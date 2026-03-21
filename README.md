@@ -1,2 +1,3 @@
-# pro-sports-analytics-iqem
-Automated issue comment bot repository
+# Pro Sports Analytics Iqem
+
+Automated issue comment bot repository.
